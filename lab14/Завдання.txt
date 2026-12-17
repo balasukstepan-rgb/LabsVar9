@@ -1,0 +1,2 @@
+Виконати практичні завдання ЛР17 https://drive.google.com/file/d/1PblRUsIvZ9s7fPf8a90K5YmrdeKhqMQy/view?usp=sharing.
+ Примітка! В завданні 1 використовувати принцип інкапсуляції.
